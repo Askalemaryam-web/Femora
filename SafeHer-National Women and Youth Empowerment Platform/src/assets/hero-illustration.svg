@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="760" viewBox="0 0 960 760" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="108" y1="65" x2="816" y2="747" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F1FF"/>
+      <stop offset="1" stop-color="#FBE8F2"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="260" y1="84" x2="690" y2="669" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6A2A9A"/>
+      <stop offset="1" stop-color="#43106F"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="573" y1="402" x2="762" y2="738" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E43E9D"/>
+      <stop offset="1" stop-color="#AD1678"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="272" y1="411" x2="469" y2="725" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9D56A"/>
+      <stop offset="1" stop-color="#E7A936"/>
+    </linearGradient>
+    <pattern id="textile" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M14 2 26 14 14 26 2 14 14 2Z" stroke="#fff" stroke-opacity=".2" stroke-width="2"/>
+    </pattern>
+    <filter id="shadow" x="143" y="106" width="681" height="643" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="960" height="760" rx="38" fill="url(#backdrop)"/>
+  <circle cx="777" cy="147" r="77" fill="#F5C542" fill-opacity=".72"/>
+  <circle cx="175" cy="589" r="78" fill="#D51A8C" fill-opacity=".08"/>
+  <path d="M206 690V335c0-155 122-281 274-281s274 126 274 281v355H206Z" fill="#fff" fill-opacity=".62"/>
+  <path d="M234 690V345c0-138 110-250 246-250s246 112 246 250v345H234Z" fill="url(#arch)"/>
+  <path d="M273 690V354c0-116 92-210 207-210s207 94 207 210v336H273Z" fill="#F6E8FB" fill-opacity=".16"/>
+  <path d="M280 690V356c0-111 89-201 200-201s200 90 200 201v334H280Z" fill="url(#textile)" opacity=".8"/>
+  <path d="M655 236h111v212H655z" fill="#fff" fill-opacity=".19"/>
+  <path d="M670 256h82v4h-82zm0 20h82v4h-82zm0 20h82v4h-82zm0 20h82v4h-82z" fill="#fff" fill-opacity=".8"/>
+  <path d="M125 690h714" stroke="#D8C8E1" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="474" cy="686" rx="262" ry="25" fill="#32174C" fill-opacity=".12" filter="url(#shadow)"/>
+  <!-- Seated learner -->
+  <path d="M273 498c-39 17-70 49-85 91l-33 101h222l-13-119-91-73Z" fill="#42166D"/>
+  <path d="M286 500c37-14 72 3 91 37l55 100-53 34-82-88-46-83 35 0Z" fill="url(#shirt)"/>
+  <path d="M191 575c-19 20-30 48-38 78l-12 37h67l31-94-48-21Z" fill="#42166D"/>
+  <path d="M324 332c-2-53 37-94 86-94 51 0 86 41 82 96l-5 75c-3 50-37 89-82 89-44 0-76-39-79-87l-2-79Z" fill="#9A5A3D"/>
+  <path d="M322 351c-22-15-30-53-20-91 14-52 57-79 111-75 61 5 95 52 79 113-7-28-28-42-50-46-14 30-58 52-114 54l-6 45Z" fill="#211332"/>
+  <path d="M359 371c8 5 16 5 23 0m55 0c8 5 16 5 23 0" stroke="#341A28" stroke-width="5" stroke-linecap="round"/>
+  <path d="M389 416c14 13 31 13 46 0" stroke="#6B2438" stroke-width="5" stroke-linecap="round"/>
+  <path d="M360 473v46c22 18 51 19 75 0v-47" fill="#9A5A3D"/>
+  <path d="M341 500c-25 16-43 43-49 80l-20 110h211l-14-110c-5-39-25-66-55-80-21 29-52 30-73 0Z" fill="url(#shirt)"/>
+  <path d="M336 506c21 20 53 24 83-1" stroke="#fff" stroke-opacity=".5" stroke-width="5"/>
+  <path d="M355 588h92v11h-92zm0 24h92v11h-92zm0 24h61v11h-61z" fill="#fff" fill-opacity=".75"/>
+  <!-- Standing mentor -->
+  <path d="M633 514c-36 11-63 39-77 79l-31 97h246l-24-107c-11-47-51-77-114-69Z" fill="url(#dress)"/>
+  <path d="M629 331c-1-51 37-91 83-91 49 0 82 39 79 93l-5 73c-3 48-35 84-78 84-42 0-73-37-76-83l-3-76Z" fill="#6F3C2E"/>
+  <path d="M626 348c-22-18-27-50-17-82 15-48 54-70 104-67 58 4 87 49 73 105-13-25-34-37-52-39-21 30-58 48-104 50l-4 33Z" fill="#241332"/>
+  <path d="M655 369c7 5 14 5 21 0m49 0c7 5 14 5 21 0" stroke="#291723" stroke-width="5" stroke-linecap="round"/>
+  <path d="M680 411c13 11 28 11 41 0" stroke="#5B2630" stroke-width="5" stroke-linecap="round"/>
+  <path d="M662 469v48c20 17 46 18 69 0v-48" fill="#6F3C2E"/>
+  <path d="M635 505c27 20 58 23 88 0 33 11 55 38 64 79l25 106H555l24-108c9-41 28-66 56-77Z" fill="url(#dress)"/>
+  <path d="M633 514c25 15 57 19 89-1" stroke="#F7B1D7" stroke-width="5"/>
+  <path d="M617 570h119v9H617zm-9 25h136v9H608zm-7 25h151v9H601z" fill="#fff" fill-opacity=".22"/>
+  <!-- Shared table and laptop -->
+  <path d="M280 630h418l47 41H235l45-41Z" fill="#fff"/>
+  <path d="M235 671h510v16H235z" fill="#D7C2E1"/>
+  <path d="M408 548h122v81H408z" fill="#34144F"/>
+  <path d="M417 556h104v63H417z" fill="#E9DDF1"/>
+  <path d="M396 629h151l-12 13H408l-12-13Z" fill="#8A5E9F"/>
+  <path d="M442 575h54v5h-54zm0 12h70v5h-70zm0 12h49v5h-49z" fill="#8A5E9F"/>
+  <circle cx="480" cy="658" r="5" fill="#F5C542"/>
+  <path d="M93 641h79m617-419h73" stroke="#D51A8C" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/>
+  <path d="m766 202 20 20-20 20-20-20 20-20Z" fill="#fff" stroke="#D51A8C" stroke-width="3"/>
+  <path d="m172 621 20 20-20 20-20-20 20-20Z" fill="#fff" stroke="#4B148C" stroke-width="3"/>
+</svg>

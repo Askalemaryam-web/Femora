@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  font-family: 'Poppins', 'Noto Sans Ethiopic', sans-serif;
+  color: #21182c;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --purple: #4B148C;
+  --purple-2: #6E238C;
+  --magenta: #D51A8C;
+  --lavender: #F5EDFF;
+  --gold: #F5C542;
+  --ink: #21182c;
+  --muted: #756d7e;
+  --line: #ece7f0;
+  --surface: #ffffff;
+  --soft: #faf8fc;
+  --radius-card: 16px;
+  --shadow-card: 0 12px 32px rgba(50, 30, 60, .06);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--surface); }
+button, input, select, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+:root[data-theme="dark"] {
+  --ink: #f7f1fb; --muted: #bdb4c7; --line: #332a3d; --surface: #17121d; --soft: #201828;
+  color: var(--ink); background: var(--surface); color-scheme: dark;
+}
